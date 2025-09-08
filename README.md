@@ -1,11 +1,9 @@
-# a3
+# AVALIAÇÃO 3
 # Projeto MVC em JavaScript (Node + Express + EJS)
-
-Aqui está o **código fonte** do projeto que implementa os requisitos descritos:
 
 ---
 
-## 📦 package.json
+## package.json
 
 ```json
 {
@@ -27,7 +25,7 @@ Aqui está o **código fonte** do projeto que implementa os requisitos descritos
 
 ---
 
-## 🚀 src/server.js
+## src/server.js
 
 ```js
 import app from './app.js';
@@ -40,7 +38,7 @@ app.listen(PORT, () => {
 
 ---
 
-## ⚙️ src/app.js
+## src/app.js
 
 ```js
 import express from 'express';
@@ -79,7 +77,7 @@ export default app;
 
 ---
 
-## 🧭 src/routes/todoRoutes.js
+## src/routes/todoRoutes.js
 
 ```js
 import { Router } from 'express';
@@ -101,7 +99,7 @@ export default router;
 
 ---
 
-## 🧠 src/models/Todo.js
+## src/models/Todo.js
 
 ```js
 let seq = 1;
@@ -148,7 +146,7 @@ export function remove(id) {
 
 ---
 
-## 🕹️ src/controllers/todoController.js
+## src/controllers/todoController.js
 
 ```js
 import * as Todo from '../models/Todo.js';
